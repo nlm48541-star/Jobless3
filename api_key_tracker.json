@@ -1,18 +1,18 @@
 {
   "openrouter": {
-    "current_index": 1,
-    "last_updated": "2026-12-01T08:25:39.123312"
+    "current_index": 0,
+    "last_updated": "2026-12-01T11:15:37.073561"
   },
   "ollama": {
     "current_index": 0,
-    "last_updated": "2026-12-01T08:13:51.587944"
+    "last_updated": "2026-12-01T11:05:46.135015"
   },
   "gemini_text": {
     "current_index": 0,
-    "last_updated": "2026-12-01T08:09:04.476529"
+    "last_updated": "2026-12-01T11:01:43.432378"
   },
   "groq": {
     "current_index": 0,
-    "last_updated": "2026-12-01T08:13:52.253329"
+    "last_updated": "2026-12-01T11:05:46.764647"
   }
 }
